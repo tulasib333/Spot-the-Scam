@@ -23,11 +23,11 @@ Key Challenges Faced in Spot the Scam
 
 6. Interactive Sentence Clicking in Case 1
 - The issue: In Case 1, students must click on the specific suspicious line inside the email body, but regular text paragraphs didn't have separate clickable areas.
-- The fix: Wrapped every sender line, subject line, and body sentence in distinct `<span>` elements with hover outlines and pointer cursors, checking the clicked element against `question.suspiciousLine`.
+- The fix: Wrapped every sender line, subject line, and body sentence in distinct inspectable elements with hover outlines and pointer cursors, checking the clicked element against `question.suspiciousTarget`.
 
 7. Memorizing Choice Positions in Case 2
 - The issue: When replaying Case 2, students could memorize that button "B" or "C" was the safe choice without actually reading the dilemma.
-- The fix: Created a `shuffleArray()` helper that randomizes the position of all 4 choice buttons every time a question renders, while keeping tracking tied to the true `correctAnswer`.
+- The fix: Created a `shuffleArray()` helper that randomizes the position of all 4 choice buttons every time a question renders using a deterministic seed, while keeping tracking tied to the true `correctAnswer`.
 
 8. Sticky "Next" Bar Covering Explanations on Mobile
 - The issue: On mobile screens, the sticky "Continue to Next" bottom bar floated over the explanation text, preventing students from reading why an answer was right or wrong.
@@ -35,7 +35,7 @@ Key Challenges Faced in Spot the Scam
 
 9. Top Navigation Drift on Mid-Sized Laptops
 - The issue: On screen widths between 768px and 1024px, the header logo, navigation items, and PWA button collided and wrapped into a broken second row.
-- The fix: Switched `.header-container` to a strict single-line flex layout, gave nav items `flex-shrink: 0`, and collapsed navigation into a clean mobile hamburger menu at 768px and below.
+- The fix: Switched `.header-container` to a strict single-line flex layout, gave nav items `flex-shrink: 0`, and collapsed navigation into a clean mobile hamburger menu at 1040px and below.
 
 10. Shared Classroom Computer Score Overlap
 - The issue: On shared school computers or lab laptops, the previous student's scores, XP, and unlocked badges remained on screen for the next student.
@@ -43,4 +43,12 @@ Key Challenges Faced in Spot the Scam
 
 11. Desktop Nav Wrapping and Mobile Score Squishing
 - The issue: On 100% zoom laptop displays, nav item pills wrapped internal words into two lines ("Case\n1", "Safety\nGuide"). On phones, the "Score: 0" chip squished into a narrow vertical shape ("Score:\n0") and the progress bar got squeezed out.
-- The fix: Added `white-space: nowrap; flex-shrink: 0;` to all navigation pills, added intermediate responsive scaling for desktop viewports, and redesigned the mobile `.session-metrics-bar` into a clean two-row layout (top row: label on left, un-squished score pill on right; bottom row: 100% full-width progress track).
+- The fix: Added `white-space: nowrap; flex-shrink: 0;` to all navigation pills, added intermediate responsive scaling for desktop viewports, and redesigned the mobile `.session-metrics-bar` into a clean two-row layout.
+
+12. Client Handoff Navigation Shifting and Aesthetic Alignment (PDF Items 02-10)
+- The issue: Switching between Dashboard and Case screens shifted tab horizontal positions sideways due to differing tab counts and actions. Passive instructions looked like interactive buttons, email headers had pop-up macOS colored dots, and Case 2 read as narrative text rather than an active situation.
+- The fix: Unified all screens to the exact same 5 tabs (`Dashboard`, `Case 1`, `Case 2`, `Case 3`, `Safety Guide`), locked brand container width to anchor start positions, added an elegant underline indicator for active selection without width shift, converted callouts and passing goals to clean typography, replaced macOS dots with an authentic opened Gmail layout, and built a smartphone chat simulator mockup with incoming dialogue bubbles for Case 2.
+
+13. Mobile Email Sender Vertical Letter Wrapping and Clue Chip Squeeze
+- The issue: On 375px mobile viewports (e.g., iPhone), the Step 2 inspection cue chip (`👉 Click suspicious line`) crammed into the sender flex row alongside the avatar, date stamp, and long email addresses, squeezing the sender container down to ~8px width and forcing words to wrap vertically one letter per line.
+- The fix: Extracted the inspection cue into a dedicated full-width top banner (`.inspect-cue-banner`) above the email card, applied `word-break: break-word; overflow-wrap: anywhere;` to all address lines, and updated the mobile media query to wrap the sender row cleanly with the date stamp underneath.

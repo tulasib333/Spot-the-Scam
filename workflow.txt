@@ -31,7 +31,7 @@ The application is built around realistic email scrutiny and threat reflex train
   * Reset browser progress button to restart fresh on shared school or lab computers.
 - JS files: js/app.js, js/install.js
 
-1.2 case1.html -> Case 1: Spot the Scam (Email Scrutiny & Line Inspection)
+1.2 case1.html -> Case 1: Spotting Phishing Emails (Email Scrutiny & Line Inspection)
 - Purpose: train users to spot visual anomalies in email communications.
 - Responsibilities:
   * Render an authentic desktop email client sandbox ("Inspectable Sandbox").
@@ -41,7 +41,7 @@ The application is built around realistic email scrutiny and threat reflex train
   * Track running score (20 questions total, 15 to pass).
 - JS files: js/questions.js, js/app.js, js/case1.js, js/install.js
 
-1.3 case2.html -> Case 2: What Would You Do Next? (Decision Reflexes)
+1.3 case2.html -> Case 2: Everyday Decision Dilemmas (Decision Reflexes)
 - Purpose: practical decision dilemmas testing real-world incident response.
 - Responsibilities:
   * Present 20 workplace and personal dilemmas (e.g., unexpected 2FA texts, prize notifications, urgent invoice demands).
@@ -164,7 +164,7 @@ Badges are awarded automatically via `giveBadge(badgeId)` when qualification mil
 6) Case-by-Case Investigation Workflow
 ======================================
 
-6.1 Case 1: Spot the Scam Workflow
+6.1 Case 1: Spotting Phishing Emails Workflow
 Controller: `js/case1.js`
 Data array: `emailQuestions` (in `js/questions.js`)
 
@@ -185,7 +185,7 @@ Flow:
 7. After question 20, `finishCase()` records final score, computes XP/badges, saves `lastResult`, and navigates to `result.html`.
 
 
-6.2 Case 2: What Would You Do Next? Workflow
+6.2 Case 2: Everyday Decision Dilemmas Workflow
 Controller: `js/case2.js`
 Data array: `choiceQuestions` (in `js/questions.js`)
 
