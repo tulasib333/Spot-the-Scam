@@ -1,10 +1,5 @@
 @import url("base.css");
 
-/* ==========================================================================
-   Safety Guide (Three Core Rules) Page Styling
-   Clean, student-friendly editorial layout
-   ========================================================================== */
-
 .rules-grid {
     display: flex;
     flex-direction: column;
@@ -99,7 +94,6 @@
     color: #b91c1c;
 }
 
-/* What to do checklist box */
 .help-checklist-box {
     background: #ffffff;
     border: 1.5px solid var(--border-warm, #e8e2d9);

@@ -486,7 +486,6 @@ function fillOverall(data) {
     const casesCompletedVal = document.getElementById("cases-completed-val");
     if (casesCompletedVal) casesCompletedVal.textContent = done + " / 3";
 
-    // Progress Donut Circle Computation across 60 total questions
     let questionsDone = 0;
     for (let c = 1; c <= 3; c++) {
         const passed = data["case" + c + "Passed"];
@@ -509,7 +508,7 @@ function fillOverall(data) {
 
     const circle = document.getElementById("progress-circle-fill");
     if (circle) {
-        const circumference = 301.59; // 2 * pi * 48
+        const circumference = 301.59;
         const offset = circumference - (overallPercent / 100) * circumference;
         circle.style.strokeDashoffset = String(offset);
     }

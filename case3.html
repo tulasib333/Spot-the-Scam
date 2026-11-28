@@ -56,7 +56,7 @@
     </header>
 
     <main class="main-wrapper" id="main">
-        <!-- Advisory Notice if accessed early -->
+        
         <section id="lock-panel" class="lock-advisory-panel panel" hidden>
             <h2>Suggested: Try Earlier Cases First</h2>
             <p>Case 3 (Full 3-Step Investigations) combines classifying messages, pinpointing red flags, and choosing the safest actions. We recommend completing Cases 1 and 2 first, but you can start Case 3 whenever you feel ready.</p>
@@ -66,7 +66,6 @@
             </div>
         </section>
 
-        <!-- Active Playing Area -->
         <section id="play-panel">
             <div class="case-page-head">
                 <span class="case-kicker-badge">Case 3 · 3-Step Investigations</span>
@@ -80,7 +79,6 @@
                 </p>
             </div>
 
-            <!-- Session Metrics Bar -->
             <div class="session-metrics-bar progress-box">
                 <div class="metric-label-group">
                     <span class="metric-pill-num" id="progress-label">Message 1 of 20</span>
@@ -93,9 +91,8 @@
                 </div>
             </div>
 
-            <!-- Simulation Grid -->
             <div class="simulation-grid play-grid">
-                <!-- Left: Incoming Message Card -->
+                
                 <div class="evidence">
                     <article class="message-evidence-card email-card">
                         <div class="message-card-header">
@@ -111,9 +108,8 @@
                     </article>
                 </div>
 
-                <!-- Right: 3-Step Console -->
                 <div class="simulation-console decisions">
-                    <!-- Step 1: Classification -->
+                    
                     <div class="step-module question-block">
                         <span class="step-tag-pill step-tag">Step 1</span>
                         <h2 class="step-question-title">Is this message a scam or safe?</h2>
@@ -130,7 +126,6 @@
                     </div>
                     <div id="feedback" class="feedback" aria-live="polite"></div>
 
-                    <!-- Step 2: Main Clue -->
                     <section id="clue-box" class="step-module question-block" hidden style="margin-top: 20px;">
                         <span class="step-tag-pill step-tag">Step 2</span>
                         <h2 class="step-question-title">What gave it away?</h2>
@@ -138,7 +133,6 @@
                     </section>
                     <div id="clue-feedback" class="feedback" aria-live="polite"></div>
 
-                    <!-- Step 3: Safe Action -->
                     <section id="action-box" class="step-module question-block" hidden style="margin-top: 20px;">
                         <span class="step-tag-pill step-tag">Step 3</span>
                         <h2 class="step-question-title">What is the safest next step?</h2>

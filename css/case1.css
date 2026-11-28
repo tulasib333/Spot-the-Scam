@@ -1,11 +1,7 @@
-/* ==========================================================================
-   Case 1 - Spot the Scam Interactive Investigation Screen
-   Authentic Sleuth Mail Sandbox with Clickable Threat Inspection
-   ========================================================================== */
+
 
 @import url("base.css");
 
-/* Breadcrumb & Investigation Header */
 .case-page-head {
     margin-bottom: 24px;
     padding-bottom: 18px;
@@ -73,7 +69,6 @@
     box-shadow: none;
 }
 
-/* Status Tracker Bar - Standard Sans-Serif Typography */
 .session-metrics-bar {
     display: flex;
     align-items: center;
@@ -117,7 +112,6 @@
     max-width: 280px;
 }
 
-/* Two-Column Investigation Layout */
 .investigation-grid {
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
@@ -125,7 +119,6 @@
     align-items: start;
 }
 
-/* Left Column: Simulated Mail Client Window (Opened Gmail View) */
 .mail-viewer-window {
     background: #ffffff;
     border: 1px solid var(--border-strong);
@@ -134,7 +127,6 @@
     overflow: hidden;
 }
 
-/* Opened Gmail-Style Header */
 .gmail-message-header {
     background: #ffffff;
     border-bottom: 1px solid var(--border-warm);
@@ -265,7 +257,6 @@
     transition: all 0.18s ease;
 }
 
-/* Inspection State Active */
 .is-inspecting .mail-subject-row,
 .is-inspecting .gmail-sender-row,
 .is-inspecting .inspectable-line,
@@ -284,7 +275,6 @@
     box-shadow: 0 2px 6px rgba(245, 158, 11, 0.15);
 }
 
-/* Result highlighting */
 .is-selected-correct {
     background-color: var(--safe-bg) !important;
     border-color: var(--safe-green) !important;
@@ -308,7 +298,6 @@
     margin-top: 12px;
 }
 
-/* Right Column: Decision Console Panel */
 .decisions-console-panel {
     background: var(--surface-card);
     border: 1px solid var(--border-warm);
@@ -341,7 +330,6 @@
     margin: 0 0 14px;
 }
 
-/* Step 1 Clean Binary Choice Controls */
 .binary-choice-pair {
     display: grid;
     grid-template-columns: 1fr;
@@ -408,7 +396,6 @@
     margin-top: 4px;
 }
 
-/* Step 2 Line Selection Instruction */
 .step2-guidance-note {
     font-size: 0.92rem;
     color: var(--ink-body);

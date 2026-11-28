@@ -1,26 +1,20 @@
-/* ==========================================================================
-   Spot the Scam - Premium Editorial Minimal SaaS Design System
-   Restrained Palette: Clean Off-White, Pure White, Charcoal, Dark Navy Slate
-   Intentional Typography, Spacing, Contrast, and Visual Hierarchy
-   ========================================================================== */
+
 
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@600;700&display=swap');
 
 :root {
-    /* Premium Minimal SaaS Canvas & Surfaces */
+    
     --canvas-bg: #f4f5f7;
     --surface-card: #ffffff;
     --surface-card-subtle: #f8fafc;
     --surface-tint: #f1f5f9;
     --surface-warm: #f8fafc;
 
-    /* Single restrained dark accent (Charcoal / Deep Slate Navy) */
     --brand-primary: #1e293b;
     --brand-dark: #0f172a;
     --brand-accent: #0f172a;
     --brand-light: #f1f5f9;
 
-    /* Semantic Feedback (Subtle & purposeful) */
     --scam-red: #dc2626;
     --scam-bg: #fef2f2;
     --scam-border: #fecaca;
@@ -34,14 +28,12 @@
     --gold-text: #0f172a;
     --gold-accent: #64748b;
 
-    /* Typography Scale */
     --ink-black: #0f172a;
     --ink-dark: #1e293b;
     --ink-body: #475569;
     --ink-muted: #64748b;
     --ink-faint: #94a3b8;
 
-    /* Clean Borders & Soft SaaS Shadows */
     --border-warm: #eaecf0;
     --border-strong: #e2e8f0;
     --border-subtle: #f1f5f9;
@@ -50,7 +42,6 @@
     --shadow-card: 0 4px 16px -2px rgba(15, 23, 42, 0.04), 0 2px 6px -1px rgba(15, 23, 42, 0.02);
     --shadow-lift: 0 10px 24px -4px rgba(15, 23, 42, 0.07), 0 4px 8px -2px rgba(15, 23, 42, 0.03);
 
-    /* Typography & Radii */
     --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
 
@@ -110,9 +101,6 @@ body {
     top: 16px;
 }
 
-/* ==========================================================================
-   Header Navbar: Clean Minimal SaaS Top Bar
-   ========================================================================== */
 .site-header {
     width: 100%;
     background: #ffffff;
@@ -182,7 +170,6 @@ body {
     letter-spacing: 0.01em;
 }
 
-/* Nav links: Stable alignment across all pages without layout shift */
 .site-nav {
     display: flex;
     align-items: center;
@@ -226,7 +213,6 @@ body {
     stroke: var(--ink-black);
 }
 
-/* Subtle, deliberate underline indicator for active tab */
 .nav-item.active::after,
 .nav-item[aria-current="page"]::after {
     content: "";
@@ -272,14 +258,12 @@ body {
     background: var(--surface-warm);
 }
 
-/* Main Container */
 .main-wrapper {
     max-width: 1200px;
     margin: 0 auto;
     padding: 24px 20px 48px;
 }
 
-/* Buttons */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -357,7 +341,6 @@ body {
     display: flex;
 }
 
-/* Badges / Status Pills */
 .pill {
     display: inline-flex;
     align-items: center;
@@ -380,7 +363,6 @@ body {
     border: 1px solid #fde68a;
 }
 
-/* Feedback callout boxes across all cases */
 .feedback-box,
 .feedback {
     border-radius: var(--radius-md);
@@ -418,7 +400,6 @@ body {
     font-weight: 600;
 }
 
-/* Footer */
 .site-footer {
     background-color: #ffffff;
     border-top: 1px solid var(--border-warm);
@@ -437,7 +418,6 @@ body {
     color: var(--ink-muted);
 }
 
-/* Intermediate & Mobile Responsive */
 @media (max-width: 1240px) {
     .header-container {
         padding: 0 16px;
@@ -523,7 +503,6 @@ body {
     }
 }
 
-/* Custom In-App Modal Dialog */
 .custom-modal-overlay {
     position: fixed;
     top: 0;

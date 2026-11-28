@@ -120,7 +120,6 @@ function showQuestion() {
     document.getElementById("score-label").textContent = "Score: " + score;
     document.getElementById("score-bar").style.width = Math.round((currentQuestion / questions.length) * 100) + "%";
 
-    // Item 07: Parse scenario into realistic Phone Chat interface
     const sceneTextEl = document.getElementById("scene-text");
     const sceneTitleEl = document.getElementById("scene-title");
     const settingPillEl = document.getElementById("chat-setting-context");
@@ -186,7 +185,6 @@ function showQuestion() {
     const nextButton = document.getElementById("next-btn");
     const feedbackEl = document.getElementById("feedback");
 
-    // Item 09: Cut repeated/redundant guidance under choices before answering
     if (step === "choose") {
         if (feedbackEl) {
             feedbackEl.textContent = "";

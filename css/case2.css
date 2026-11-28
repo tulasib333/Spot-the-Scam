@@ -1,6 +1,4 @@
-/* ==========================================================================
-   Case 2 - What Would You Do Next? Screen Styles
-   ========================================================================== */
+
 
 @import url("base.css");
 
@@ -71,7 +69,6 @@
     box-shadow: none;
 }
 
-/* Status Tracker Bar - Standard Sans-Serif Typography */
 .session-metrics-bar {
     display: flex;
     align-items: center;
@@ -115,7 +112,6 @@
     max-width: 280px;
 }
 
-/* Two-column layout */
 .scenario-layout-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -123,7 +119,6 @@
     align-items: start;
 }
 
-/* Realistic Smartphone Chat Simulator (Item 07) */
 .phone-mockup-frame {
     background: #ffffff;
     border: 1.5px solid #cbd5e1;
@@ -289,7 +284,6 @@
     color: var(--ink-muted);
 }
 
-/* Scenario Evidence Card */
 .scenario-detail-card {
     background: #ffffff;
     border: 1.5px solid var(--border-strong);
@@ -331,7 +325,6 @@
     margin: 0;
 }
 
-/* Actions Right Panel */
 .scenario-decision-panel {
     background: var(--surface-card);
     border: 1.5px solid var(--border-warm);
@@ -347,7 +340,6 @@
     margin: 0 0 18px;
 }
 
-/* 4 Options Grid */
 .options-choices-list {
     display: flex;
     flex-direction: column;
@@ -441,7 +433,6 @@
     border: 1px solid #fca5a5;
 }
 
-/* Modal Lock Callout */
 .lock-advisory-panel {
     background: var(--surface-card);
     border: 1.5px solid var(--border-warm);

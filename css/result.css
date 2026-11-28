@@ -1,6 +1,4 @@
-/* ==========================================================================
-   Results Page - Professional Score & Debriefing Dashboard
-   ========================================================================== */
+
 
 @import url("base.css");
 
@@ -107,7 +105,6 @@
     margin-top: 26px;
 }
 
-/* Review Answers Collapsible List */
 .review-answers-section {
     background: var(--surface-card);
     border: 1.5px solid var(--border-warm);

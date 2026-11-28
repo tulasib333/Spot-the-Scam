@@ -56,7 +56,7 @@
     </header>
 
     <main class="main-wrapper" id="main">
-        <!-- Page Header -->
+        
         <div class="case-page-head">
             <span class="case-kicker-badge">Case 1 · Email Practice</span>
             <h1 class="case-main-title">Spotting Phishing Emails</h1>
@@ -69,7 +69,6 @@
             </p>
         </div>
 
-        <!-- Session Progress Tracker -->
         <div class="session-metrics-bar progress-box">
             <div class="metric-label-group">
                 <span class="metric-pill-num" id="progress-label">Email 1 of 20</span>
@@ -82,17 +81,15 @@
             </div>
         </div>
 
-        <!-- Two Column Investigation Grid -->
         <section class="investigation-grid" id="play-panel">
-            <!-- Left: Simulated Opened Webmail Client -->
+            
             <div class="evidence">
                 <div class="mail-viewer-window email-card" id="email-inspect-card">
-                    <!-- Active Inspection Cue Banner (Reveals in Step 2) -->
+                    
                     <div id="inspect-hint" class="inspect-cue-banner" hidden>
                         👉 Click the suspicious line in the email (Sender, Subject, or body text)
                     </div>
 
-                    <!-- Opened Gmail / Webmail Header Layout -->
                     <div class="gmail-message-header">
                         <div class="mail-subject-row inspectable-row" id="row-subject" data-line-id="subject">
                             <h2 class="mail-subject-title inspectable-text" id="email-subject">loading...</h2>
@@ -115,17 +112,15 @@
                         </div>
                     </div>
 
-                    <!-- Email Message Body Content -->
                     <div class="mail-body-content" id="email-body-lines">
-                        <!-- Dynamic inspectable lines rendered here -->
+                        
                     </div>
                 </div>
                 <div id="category-label" class="lesson-topic-footer topic"></div>
             </div>
 
-            <!-- Right: Decision Console -->
             <div class="decisions-console-panel decisions">
-                <!-- Step 1 Classification -->
+                
                 <div class="step-card-module question-block">
                     <span class="step-number-tag step-tag">Step 1</span>
                     <h2 class="step-prompt-heading">Is this email a scam or safe?</h2>
@@ -150,7 +145,6 @@
 
                 <div id="feedback" class="feedback" aria-live="polite"></div>
 
-                <!-- Step 2 Line Identification (reveals after Step 1) -->
                 <section id="clue-box" class="step-card-module question-block" hidden style="margin-top: 20px;">
                     <span class="step-number-tag step-tag">Step 2</span>
                     <h2 class="step-prompt-heading">Which line in the email looks suspicious?</h2>

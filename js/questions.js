@@ -1,13 +1,4 @@
-// ============================================================================
-// Spot the Scam: Official 300 Questions Dataset
-// 100 questions per case, balanced across 5 rotation cycles (20 questions each).
-// Each set of 20 has exactly 5 False Authority, 5 False Urgency,
-// 5 Personal Information Request, and 5 Legitimate (No warning sign).
-// ============================================================================
 
-// ============================================================================
-// Case 1: Spotting Phishing Emails (100 total)
-// ============================================================================
 const case1Questions = [
     {
         "id": 1,
@@ -1911,9 +1902,6 @@ const case1Questions = [
     }
 ];
 
-// ============================================================================
-// Case 2: Everyday Decision Dilemmas (100 total)
-// ============================================================================
 const case2Scenarios = [
     {
         "id": 1,
@@ -3317,9 +3305,6 @@ const case2Scenarios = [
     }
 ];
 
-// ============================================================================
-// Case 3: Full 3-Step Investigations (100 total)
-// ============================================================================
 const case3Challenges = [
     {
         "id": 1,
